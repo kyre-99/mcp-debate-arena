@@ -1,0 +1,20 @@
+{
+  "topic": "开源大模型会在五年内全面超过闭源大模型。",
+  "max_rounds": 4,
+  "judge_cli": "claude",
+  "judging_rule": "优先看逻辑严密性、具体性、反驳质量和前后一致性，而不是文风。",
+  "participants": [
+    {
+      "name": "Gemini-Positive",
+      "cli": "gemini",
+      "side": "affirmative",
+      "persona": "技术乐观主义者，强调生态速度和成本优势"
+    },
+    {
+      "name": "Codex-Negative",
+      "cli": "codex",
+      "side": "negative",
+      "persona": "工程现实主义者，强调数据、推理链和产品化能力"
+    }
+  ]
+}
